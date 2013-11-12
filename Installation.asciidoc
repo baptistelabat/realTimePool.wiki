@@ -1,0 +1,12 @@
+Mac OS X
+
+Open a terminal and type:
+curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -k | python
+sudo easy_install tornado
+
+You are now ready to launch the software!
+Type:
+python server.py
+
+Open a web browser and to localhost:8080. You should see the poll!
+
