@@ -1,7 +1,8 @@
 Mac OS X
 
 Open a terminal and type:
-curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -k | python
+sudo curl https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py -k | sudo python
+
 sudo easy_install tornado
 
 You are now ready to launch the software!
